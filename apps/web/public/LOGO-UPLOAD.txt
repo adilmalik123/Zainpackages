@@ -1,0 +1,18 @@
+Add your PNG logo file in this folder:
+
+C:\Users\ADIL\Downloads\zainpackages\apps\web\public
+
+Use this exact filename:
+
+zain-packages-logo.png
+
+Recommended:
+- transparent background PNG
+- width 1200px or more
+
+The website is now configured to use this PNG automatically in:
+- header
+- footer
+- homepage logo section
+
+If the PNG is missing, the site will fall back to the existing SVG logo.
